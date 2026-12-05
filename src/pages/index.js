@@ -1,3 +1,21 @@
+import "./index.css";
+import {
+  enableValidation,
+  settings,
+  resetValidation,
+  disableButton,
+} from "../scripts/validation.js";
+
+import logoSrc from "../images/logo.svg";
+import avatarSrc from "../images/avatar.jpg";
+import pencilSrc from "../images/pencil.svg";
+import plusSrc from "../images/plus.svg";
+
+document.querySelector(".header__logo").src = logoSrc;
+document.querySelector(".profile__avatar").src = avatarSrc;
+document.querySelector(".profile__pencil-icon").src = pencilSrc;
+document.querySelector(".profile__plus-icon").src = plusSrc;
+
 const initialCards = [
   {
     name: "Golden Gate Bridge",
@@ -178,3 +196,5 @@ initialCards.forEach(function (item) {
   const cardElement = getCardElement(item);
   cardList.append(cardElement);
 });
+
+enableValidation(settings);
