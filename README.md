@@ -57,7 +57,7 @@ while building it:
 
 - [Spots – Responsive layout (HTML & CSS)](https://drive.google.com/file/d/1EtQOikCPkZ_35kPEeeTCKIM_YGqKQEyl/view?usp=drive_link)
 - [Spots Stage 9 – Form validation and modal UX](https://www.loom.com/share/a19814db13e74c29bacb717552c462e1)
-- [Spots Final Stage – API integration](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
+- [Spots Final Stage – API integration](https://www.loom.com/share/61142c593cbb4a78855828f10d5b82c2)
 
 ## Tech Stack
 
