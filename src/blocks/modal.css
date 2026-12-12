@@ -164,7 +164,39 @@
   width: fit-content;
 }
 
+.modal__container_type_delete {
+  max-width: 630px;
+  padding: 32px 20px;
+  box-sizing: border-box;
+}
+
+.modal__title_type_delete {
+  text-align: center;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.modal__form_type_delete {
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+
+.modal__submit-btn_type_delete {
+  background: #ff6565;
+}
+
+.modal__submit-btn_type_cancel {
+  background: transparent;
+  color: #212121;
+  border: 1px solid #212121;
+}
+
 @media screen and (max-width: 480px) {
+  .modal {
+    padding: 0 10px;
+  }
+
   .modal__container {
     padding: 22px 12px 12px;
   }
@@ -184,6 +216,27 @@
 
   .modal__submit-btn {
     max-width: none;
+  }
+
+  .modal__container_type_delete {
+    max-width: 300px;
+    padding: 12px;
+  }
+
+  .modal__title_type_delete {
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+
+  .modal__form_type_delete {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .modal__submit-btn_type_delete,
+  .modal__submit-btn_type_cancel {
+    max-width: 156px;
   }
 }
 
