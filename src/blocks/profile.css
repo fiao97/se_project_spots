@@ -42,6 +42,7 @@
   height: 190px;
   width: 190px;
   border-radius: 8px;
+  display: block;
 }
 
 .profile__column {
@@ -129,6 +130,13 @@
 
   .profile__avatar-btn {
     visibility: visible;
+    width: 23px;
+    height: 23px;
+    right: 5px;
+    bottom: 5px;
+    padding: 0;
+    align-items: center;
+    border-radius: 4px;
   }
 
   .profile__avatar-container {
@@ -136,7 +144,7 @@
   }
 
   .profile__avatar-btn::after {
-    content: "";
+    display: none;
   }
 
   .profile__avatar {
